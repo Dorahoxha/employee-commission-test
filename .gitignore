@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# React Native and Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Credentials and certificates
+*.pem
+*.key
+*.p12
+*.p8
+*.jks
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Confidential company data
+validation/
