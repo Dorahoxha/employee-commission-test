@@ -203,14 +203,15 @@ Simon and Howard have not confirmed every business rule. The training decisions 
 - The app uses employee 1 for demonstration. API employee IDs are NOT authenticated; never use real payroll data with it. Production requires identity, employee-scoped authorization, TLS, restricted origins, secure secret storage, audit and privacy controls.
 - ServiceTitan integration is not part of this prototype. Confirm authorized source exports or staging tables and the actual DB schema before integrating.
 
-## 9. What to show at the interview
+## 9. Future Development
 
-1. Architecture and assumed rules (45 seconds).
-2. Show your `commission_demo` tables, business units and customer installment rows in pgAdmin (60 seconds).
-3. Show the January-exclusive December rule and explain why job J002 is deferred (60 seconds).
-4. Open `/docs` and execute the summary endpoint (45 seconds).
-5. Open mobile or browser dashboard and view J002 breakdown (60 seconds).
-6. Insert the remaining payment, refresh, show $245 → $445 and pending $200 → $0 (60 seconds).
-7. Generate a PDF and explain that only authorized payroll processing can approve compensation.
+- Secure employee authentication and role-based access.
+- Administrative commission management.
+- Configurable commission rules and payroll periods.
+- Integration with authorized business and payroll data.
+- Automated commission statement distribution.
+- Detailed pay-type reporting and payroll reconciliation.
 
-Recommended language: “I developed a training proof of concept using synthetic data to understand the business workflow. It calculates commission eligibility from payment histories, distinguishes deferred commission, records processing snapshots and presents the results through a Python API and a self-service application. The actual compensation rules and data integrations need confirmation before production.”
+The prototype focuses on demonstrating the core commission
+calculation workflow. Additional functionality can be introduced
+based on confirmed business requirements.
